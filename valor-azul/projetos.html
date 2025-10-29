@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos sociais do Instituto Valor Azul - Voluntariado e Doações">
+    <title>Projetos Sociais - Instituto Valor Azul</title>
+    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔵</text></svg>">
+</head>
+<body class="page-container">
+    <header class="page-header">
+        <div class="container">
+            <nav class="nav-header">
+                <a href="index.html" class="nav-logo">Instituto Valor Azul</a>
+                <button class="nav-toggle" aria-label="Abrir menu" onclick="this.parentElement.querySelector('.nav-menu').classList.toggle('nav-menu--active')">☰</button>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projetos.html" class="nav-link active">Projetos</a>
+                        <ul class="nav-dropdown">
+                            <li><a href="#reabilitacao" class="nav-link">Reabilitação</a></li>
+                            <li><a href="#solidariedade" class="nav-link">Solidariedade Azul</a></li>
+                            <li><a href="#familia" class="nav-link">Família Azul</a></li>
+                            <li><a href="#voluntariado" class="nav-link">Voluntariado</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="cadastro.html" class="nav-link">Cadastro</a>
+                        <ul class="nav-dropdown">
+                            <li><a href="cadastro.html#voluntario" class="nav-link">Ser Voluntário</a></li>
+                            <li><a href="cadastro.html#doador" class="nav-link">Ser Doador</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#contato" class="nav-link btn btn-outline btn-sm">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero-title">Nossos Projetos Sociais</h1>
+                <p class="hero-subtitle">Conheça as iniciativas que transformam vidas e fortalecem quem dedica sua vida à segurança pública</p>
+                <img src="assets/img/projetos-gerais.svg" alt="Visão geral dos projetos do Instituto" class="card-image" style="max-width: 600px; margin: var(--space-xl) auto 0; display: block;">
+            </div>
+        </section>
+
+        <!-- Projetos em Destaque -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-primary">Projetos em Destaque</h2>
+                    <p class="section-subtitle">Nossos principais programas de apoio e reabilitação</p>
+                </div>
+
+                <div class="grid gap-xl">
+                    <!-- Projeto Reabilitação -->
+                    <article id="reabilitacao" class="col-12">
+                        <div class="card">
+                            <div class="grid gap-lg">
+                                <div class="col-12 lg:col-8">
+                                    <div class="card-body">
+                                        <h3 class="text-primary mb-md">Projeto Reabilitação e Esperança</h3>
+                                        <p class="mb-lg">Oferece acompanhamento fisioterápico, psicológico e terapia ocupacional a policiais feridos em serviço. O projeto promove a recuperação física e emocional, ajudando na reintegração social e profissional.</p>
+                                        
+                                        <h4 class="mb-sm">Principais Atividades:</h4>
+                                        <div class="grid gap-sm mb-lg">
+                                            <div class="col-6 md:col-3">
+                                                <div class="text-center p-md" style="background: var(--color-primary-50); border-radius: var(--radius-md);">
+                                                    <div class="text-2xl mb-xs">🏥</div>
+                                                    <p class="text-sm">Fisioterapia especializada</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 md:col-3">
+                                                <div class="text-center p-md" style="background: var(--color-secondary-50); border-radius: var(--radius-md);">
+                                                    <div class="text-2xl mb-xs">🧠</div>
+                                                    <p class="text-sm">Acompanhamento psicológico</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 md:col-3">
+                                                <div class="text-center p-md" style="background: var(--color-success-50); border-radius: var(--radius-md);">
+                                                    <div class="text-2xl mb-xs">🔧</div>
+                                                    <p class="text-sm">Terapia ocupacional</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 md:col-3">
+                                                <div class="text-center p-md" style="background: var(--color-warning-50); border-radius: var(--radius-md);">
+                                                    <div class="text-2xl mb-xs">🤝</div>
+                                                    <p class="text-sm">Reintegração social</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="flex gap-sm flex-wrap">
+                                            <a href="cadastro.html" class="btn btn-primary">Saiba mais</a>
+                                            <a href="cadastro.html" class="btn btn-outline">Apoiar projeto</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 lg:col-4">
+                                    <img src="assets/img/reabilitacao.png" alt="Fisioterapeuta atendendo policial ferido" class="card-image w-full">
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Campanha Solidariedade Azul -->
+                    <article id="solidariedade" class="col-12">
+                        <div class="card">
+                            <div class="grid gap-lg">
+                                <div class="col-12 lg:col-4">
+                                    <img src="assets/img/doacoes.png" alt="Entrega de doações para famílias" class="card-image w-full">
+                                </div>
+                                <div class="col-12 lg:col-8">
+                                    <div class="card-body">
+                                        <h3 class="text-primary mb-md">Campanha Solidariedade Azul</h3>
+                                        <p class="mb-lg">Iniciativa de arrecadação de fundos e donativos para apoiar famílias de policiais feridos ou incapacitados. Toda a gestão é feita com transparência total e prestação de contas pública.</p>
+                                        
+                                        <h4 class="mb-sm">Como Funciona:</h4>
+                                        <div class="flex flex-column gap-sm mb-lg">
+                                            <div class="flex items-center gap-sm">
+                                                <span class="text-success">💰</span>
+                                                <span>Arrecadação de fundos via PIX, transferência ou depósito</span>
+                                            </div>
+                                            <div class="flex items-center gap-sm">
+                                                <span class="text-success">🍽️</span>
+                                                <span>Doação de alimentos, roupas e medicamentos</span>
+                                            </div>
+                                            <div class="flex items-center gap-sm">
+                                                <span class="text-success">🏥</span>
+                                                <span>Auxílio para tratamentos médicos especializados</span>
+                                            </div>
+                                            <div class="flex items-center gap-sm">
+                                                <span class="text-success">📊</span>
+                                                <span>Relatórios mensais de transparência</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="flex gap-sm flex-wrap">
+                                            <a href="#doacoes" class="btn btn-secondary">Fazer doação</a>
+                                            <a href="#transparencia" class="btn btn-ghost">Ver transparência</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Programa Família Azul -->
+                    <article id="familia" class="col-12">
+                        <div class="card">
+                            <div class="grid gap-lg">
+                                <div class="col-12 lg:col-8">
+                                    <div class="card-body">
+                                        <h3 class="text-primary mb-md">Programa Família Azul</h3>
+                                        <p class="mb-lg">Suporte psicológico e social às famílias de policiais feridos, oferecendo acompanhamento especializado para cônjuges e filhos que enfrentam esse momento difícil.</p>
+                                        
+                                        <div class="alert alert-info mb-lg">
+                                            <strong>Atendimento especializado:</strong> Nossa equipe multidisciplinar oferece suporte individualizado para cada família, respeitando suas necessidades específicas.
+                                        </div>
+                                        
+                                        <div class="flex gap-sm flex-wrap">
+                                            <a href="cadastro.html" class="btn btn-primary">Conhecer programa</a>
+                                            <a href="cadastro.html" class="btn btn-outline">Solicitar atendimento</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 lg:col-4">
+                                    <img src="assets/img/terapia-familiar.png" alt="Família de policial em atividade do programa" class="card-image w-full">
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voluntariado -->
+        <section id="voluntariado" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-primary">Voluntariado</h2>
+                    <p class="section-subtitle">Seja parte dessa causa nobre! O Instituto Valor Azul precisa de pessoas comprometidas para ajudar em diversas atividades.</p>
+                    <img src="assets/img/voluntario.jpg" alt="Grupo de voluntários do Instituto" class="card-image" style="max-width: 500px; margin: var(--spacing-lg) auto;">
+                </div>
+                
+                <h3 class="text-center mb-xl">Áreas de Atuação para Voluntários</h3>
+                
+                <div class="grid gap-lg">
+                    <div class="col-12 md:col-6 lg:col-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="text-4xl mb-md">📋</div>
+                                <h4 class="text-primary mb-md">Apoio Administrativo</h4>
+                                <p class="text-sm mb-lg">Organização de documentos e atendimento telefônico</p>
+                                <span class="tag">4h/semana</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 md:col-6 lg:col-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="text-4xl mb-md">🤝</div>
+                                <h4 class="text-primary mb-md">Acompanhamento</h4>
+                                <p class="text-sm mb-lg">Visitas hospitalares e apoio emocional</p>
+                                <span class="tag">6h/semana</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 md:col-6 lg:col-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="text-4xl mb-md">🎉</div>
+                                <h4 class="text-primary mb-md">Eventos</h4>
+                                <p class="text-sm mb-lg">Organização de campanhas e atividades de arrecadação</p>
+                                <span class="tag">Conforme demanda</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 md:col-6 lg:col-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="text-4xl mb-md">📱</div>
+                                <h4 class="text-primary mb-md">Comunicação</h4>
+                                <p class="text-sm mb-lg">Gestão de redes sociais e materiais informativos</p>
+                                <span class="tag">5h/semana</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 md:col-6 lg:col-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="text-4xl mb-md">👩‍⚕️</div>
+                                <h4 class="text-primary mb-md">Profissionais Especializados</h4>
+                                <p class="text-sm mb-lg">Psicólogos, fisioterapeutas, assistentes sociais</p>
+                                <span class="tag">Horário flexível</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 md:col-6 lg:col-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="text-4xl mb-md">💼</div>
+                                <h4 class="text-primary mb-md">Consultoria</h4>
+                                <p class="text-sm mb-lg">Advogados, contadores, gestores</p>
+                                <span class="tag">Por projeto</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-xl">
+                    <div class="card" style="max-width: 600px; margin: 0 auto;">
+                        <div class="card-body">
+                            <h4 class="text-primary mb-md">Requisitos:</h4>
+                            <div class="flex flex-wrap justify-center gap-sm mb-lg">
+                                <span class="badge badge-success">Maior de 18 anos</span>
+                                <span class="badge badge-primary">Disponibilidade mínima de 4h semanais</span>
+                                <span class="badge badge-warning">Comprometimento com a causa</span>
+                            </div>
+                            <a href="cadastro.html#voluntario" class="btn btn-primary btn-lg">👉 Inscreva-se para ser voluntário</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formas de Contribuir -->
+        <section id="doacoes" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-primary">Formas de Contribuir</h2>
+                    <img src="assets/img/contribuir.png" alt="Formas de contribuir com doações" class="card-image" style="max-width: 500px; margin: var(--spacing-lg) auto;">
+                </div>
+                
+                <div class="grid gap-lg">
+                    <div class="col-12 lg:col-6">
+                        <div class="card">
+                            <div class="card-header">
+                                <div class="flex items-center gap-sm">
+                                    <span class="text-2xl">💰</span>
+                                    <h3 class="text-primary m-0">Doação Financeira</h3>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-lg">
+                                    <h4 class="mb-sm">PIX:</h4>
+                                    <div class="flex items-center gap-sm mb-md">
+                                        <code style="background: var(--color-neutral-100); padding: var(--spacing-xs); border-radius: var(--radius-sm); flex: 1;">doacoes@valorazul.org.br</code>
+                                        <button class="btn btn-sm btn-ghost" onclick="navigator.clipboard.writeText('doacoes@valorazul.org.br')">Copiar</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-lg">
+                                    <h4 class="mb-sm">Transferência Bancária:</h4>
+                                    <div style="background: var(--color-neutral-50); padding: var(--spacing-md); border-radius: var(--radius-md);">
+                                        <p class="text-sm mb-xs"><strong>Banco do Brasil</strong></p>
+                                        <p class="text-sm mb-xs">Agência: 1234-5</p>
+                                        <p class="text-sm mb-xs">Conta: 67890-1</p>
+                                        <p class="text-sm">CNPJ: 12.345.678/0001-90</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 lg:col-6">
+                        <div class="grid gap-md">
+                            <div class="col-12">
+                                <div class="card">
+                                    <div class="card-header">
+                                        <div class="flex items-center gap-sm">
+                                            <span class="text-2xl">🍽️</span>
+                                            <h4 class="text-primary m-0">Doação de Alimentos</h4>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <p class="text-sm">Alimentos não perecíveis, cestas básicas, produtos de higiene pessoal</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-12">
+                                <div class="card">
+                                    <div class="card-header">
+                                        <div class="flex items-center gap-sm">
+                                            <span class="text-2xl">💊</span>
+                                            <h4 class="text-primary m-0">Doação de Medicamentos</h4>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <p class="text-sm">Medicamentos dentro do prazo de validade, equipamentos médicos</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-12">
+                                <div class="card">
+                                    <div class="card-header">
+                                        <div class="flex items-center gap-sm">
+                                            <span class="text-2xl">👕</span>
+                                            <h4 class="text-primary m-0">Doação de Roupas</h4>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <p class="text-sm">Roupas em bom estado, calçados, agasalhos</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-xl">
+                    <div class="card" style="max-width: 600px; margin: 0 auto;">
+                        <div class="card-body">
+                            <div class="flex items-center justify-center gap-sm mb-md">
+                                <span class="text-2xl">📍</span>
+                                <h4 class="text-primary m-0">Ponto de Coleta:</h4>
+                            </div>
+                            <p class="mb-lg">Rua da Esperança, 123 - Centro - Brasília/DF</p>
+                            <a href="cadastro.html#doador" class="btn btn-secondary btn-lg">👉 Cadastre-se como doador</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <div class="grid gap-lg text-center md:text-left">
+                <div class="col-12 md:col-4">
+                    <h3 style="color: var(--color-primary-300); margin-bottom: var(--spacing-md);">Instituto Valor Azul</h3>
+                    <p class="text-sm">Apoio e suporte a policiais feridos em serviço e suas famílias desde 2020.</p>
+                </div>
+                
+                <div class="col-12 md:col-4">
+                    <h4 style="color: var(--color-primary-300); margin-bottom: var(--spacing-md);">Nossos Projetos</h4>
+                    <div class="flex flex-column gap-xs">
+                        <a href="#reabilitacao" style="color: var(--color-neutral-300);">Reabilitação e Esperança</a>
+                        <a href="#solidariedade" style="color: var(--color-neutral-300);">Solidariedade Azul</a>
+                        <a href="#familia" style="color: var(--color-neutral-300);">Família Azul</a>
+                        <a href="#voluntariado" style="color: var(--color-neutral-300);">Voluntariado</a>
+                    </div>
+                </div>
+                
+                <div class="col-12 md:col-4">
+                    <h4 style="color: var(--color-primary-300); margin-bottom: var(--spacing-md);">Contato</h4>
+                    <div class="flex flex-column gap-xs">
+                        <span style="color: var(--color-neutral-300);">contato@valorazul.org.br</span>
+                        <span style="color: var(--color-neutral-300);">(61) 3333-2222</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid var(--color-neutral-600); margin-top: var(--spacing-lg); padding-top: var(--spacing-lg); text-align: center;">
+                <p class="text-sm" style="color: var(--color-neutral-400);">&copy; 2025 Instituto Valor Azul - CNPJ: 12.345.678/0001-90 | Organização sem fins lucrativos</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Modais -->
+    <div id="reabilitacao-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Projeto Reabilitação e Esperança</h3>
+                <button class="modal-close" data-modal-close>×</button>
+            </div>
+            <div class="modal-body">
+                <p>Nosso programa de reabilitação é completo e individualizado, atendendo cada policial de acordo com suas necessidades específicas.</p>
+                <h4>Beneficiários até agora:</h4>
+                <ul>
+                    <li>180 policiais em atendimento fisioterápico</li>
+                    <li>240 pessoas em acompanhamento psicológico</li>
+                    <li>95 casos de reintegração social bem-sucedida</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-modal-close>Fechar</button>
+                <a href="cadastro.html" class="btn btn-primary">Apoiar projeto</a>
+            </div>
+        </div>
+    </div>
+    
+    <div id="transparencia-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Transparência Financeira</h3>
+                <button class="modal-close" data-modal-close>×</button>
+            </div>
+            <div class="modal-body">
+                <h4>Demonstrativo Último Trimestre:</h4>
+                <div class="grid gap-sm">
+                    <div class="col-6">Arrecadado:</div>
+                    <div class="col-6 text-right">R$ 125.000,00</div>
+                    <div class="col-6">Investido em projetos:</div>
+                    <div class="col-6 text-right">R$ 118.500,00</div>
+                    <div class="col-6">Administrativo (5%):</div>
+                    <div class="col-6 text-right">R$ 6.500,00</div>
+                </div>
+                <p class="mt-md text-sm">Relatórios completos disponíveis mensalmente em nosso site.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-modal-close>Fechar</button>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="page-footer">
+        <div class="container">
+            <div class="grid gap-lg text-center md:text-left">
+                <div class="col-12 md:col-4">
+                    <h3 style="color: var(--color-primary-300); margin-bottom: var(--spacing-md);">Instituto Valor Azul</h3>
+                    <p class="text-sm">Apoio e suporte a policiais feridos em serviço e suas famílias desde 2020.</p>
+                </div>
+                
+                <div class="col-12 md:col-4">
+                    <h4 style="color: var(--color-primary-300); margin-bottom: var(--spacing-md);">Links Rápidos</h4>
+                    <div class="flex flex-column gap-xs">
+                        <a href="index.html" style="color: var(--color-neutral-300);">Início</a>
+                        <a href="cadastro.html" style="color: var(--color-neutral-300);">Seja Voluntário</a>
+                        <a href="#contato" style="color: var(--color-neutral-300);">Contato</a>
+                    </div>
+                </div>
+                
+                <div class="col-12 md:col-4">
+                    <h4 style="color: var(--color-primary-300); margin-bottom: var(--spacing-md);">Transparência</h4>
+                    <div class="flex flex-column gap-xs">
+                        <span class="tag" style="background: var(--color-neutral-700); color: var(--color-neutral-200); border: none;">CNPJ: 12.345.678/0001-90</span>
+                        <span class="tag" style="background: var(--color-secondary-700); color: white; border: none;">Utilidade Pública Federal</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid var(--color-neutral-600); margin-top: var(--spacing-lg); padding-top: var(--spacing-lg); text-align: center;">
+                <p class="text-sm" style="color: var(--color-neutral-400);">&copy; 2025 Instituto Valor Azul - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript da Aplicação -->
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

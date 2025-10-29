@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" style="background: linear-gradient(135deg, #eff6ff 0%, #f0f9ff 100%);">
+  <!-- Título -->
+  <text x="400" y="40" text-anchor="middle" fill="#2563eb" style="font-family: Arial, sans-serif; font-size: 24px; font-weight: bold;">
+    Projetos Instituto Valor Azul
+  </text>
+  
+  <!-- Projeto 1: Reabilitação -->
+  <g transform="translate(50, 80)">
+    <rect x="0" y="0" width="160" height="120" rx="12" fill="#3b82f6" opacity="0.1" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="80" cy="40" r="20" fill="#3b82f6"/>
+    <text x="80" y="48" text-anchor="middle" fill="white" style="font-family: Arial, sans-serif; font-size: 20px;">🏥</text>
+    <text x="80" y="75" text-anchor="middle" fill="#1e40af" style="font-family: Arial, sans-serif; font-size: 14px; font-weight: bold;">
+      Reabilitação
+    </text>
+    <text x="80" y="95" text-anchor="middle" fill="#1e40af" style="font-family: Arial, sans-serif; font-size: 12px;">
+      Fisioterapia e
+    </text>
+    <text x="80" y="110" text-anchor="middle" fill="#1e40af" style="font-family: Arial, sans-serif; font-size: 12px;">
+      Psicologia
+    </text>
+  </g>
+  
+  <!-- Projeto 2: Solidariedade -->
+  <g transform="translate(240, 80)">
+    <rect x="0" y="0" width="160" height="120" rx="12" fill="#0ea5e9" opacity="0.1" stroke="#0ea5e9" stroke-width="2"/>
+    <circle cx="80" cy="40" r="20" fill="#0ea5e9"/>
+    <text x="80" y="48" text-anchor="middle" fill="white" style="font-family: Arial, sans-serif; font-size: 20px;">🤝</text>
+    <text x="80" y="75" text-anchor="middle" fill="#0c4a6e" style="font-family: Arial, sans-serif; font-size: 14px; font-weight: bold;">
+      Solidariedade
+    </text>
+    <text x="80" y="95" text-anchor="middle" fill="#0c4a6e" style="font-family: Arial, sans-serif; font-size: 12px;">
+      Doações e
+    </text>
+    <text x="80" y="110" text-anchor="middle" fill="#0c4a6e" style="font-family: Arial, sans-serif; font-size: 12px;">
+      Arrecadação
+    </text>
+  </g>
+  
+  <!-- Projeto 3: Família -->
+  <g transform="translate(430, 80)">
+    <rect x="0" y="0" width="160" height="120" rx="12" fill="#22c55e" opacity="0.1" stroke="#22c55e" stroke-width="2"/>
+    <circle cx="80" cy="40" r="20" fill="#22c55e"/>
+    <text x="80" y="48" text-anchor="middle" fill="white" style="font-family: Arial, sans-serif; font-size: 20px;">👨‍👩‍👧‍👦</text>
+    <text x="80" y="75" text-anchor="middle" fill="#15803d" style="font-family: Arial, sans-serif; font-size: 14px; font-weight: bold;">
+      Família Azul
+    </text>
+    <text x="80" y="95" text-anchor="middle" fill="#15803d" style="font-family: Arial, sans-serif; font-size: 12px;">
+      Suporte às
+    </text>
+    <text x="80" y="110" text-anchor="middle" fill="#15803d" style="font-family: Arial, sans-serif; font-size: 12px;">
+      Famílias
+    </text>
+  </g>
+  
+  <!-- Projeto 4: Voluntariado -->
+  <g transform="translate(620, 80)">
+    <rect x="0" y="0" width="160" height="120" rx="12" fill="#f59e0b" opacity="0.1" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="80" cy="40" r="20" fill="#f59e0b"/>
+    <text x="80" y="48" text-anchor="middle" fill="white" style="font-family: Arial, sans-serif; font-size: 20px;">🙋‍♀️</text>
+    <text x="80" y="75" text-anchor="middle" fill="#b45309" style="font-family: Arial, sans-serif; font-size: 14px; font-weight: bold;">
+      Voluntariado
+    </text>
+    <text x="80" y="95" text-anchor="middle" fill="#b45309" style="font-family: Arial, sans-serif; font-size: 12px;">
+      Seja um
+    </text>
+    <text x="80" y="110" text-anchor="middle" fill="#b45309" style="font-family: Arial, sans-serif; font-size: 12px;">
+      Voluntário
+    </text>
+  </g>
+  
+  <!-- Conectores -->
+  <line x1="210" y1="140" x2="240" y2="140" stroke="#64748b" stroke-width="2" opacity="0.5"/>
+  <line x1="400" y1="140" x2="430" y2="140" stroke="#64748b" stroke-width="2" opacity="0.5"/>
+  <line x1="590" y1="140" x2="620" y2="140" stroke="#64748b" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Estatísticas -->
+  <g transform="translate(150, 250)">
+    <text x="250" y="20" text-anchor="middle" fill="#475569" style="font-family: Arial, sans-serif; font-size: 18px; font-weight: bold;">
+      Nosso Impacto
+    </text>
+    
+    <!-- Estatística 1 -->
+    <g transform="translate(0, 40)">
+      <rect x="0" y="0" width="120" height="60" rx="8" fill="#3b82f6" opacity="0.1"/>
+      <text x="60" y="25" text-anchor="middle" fill="#3b82f6" style="font-family: Arial, sans-serif; font-size: 20px; font-weight: bold;">
+        500+
+      </text>
+      <text x="60" y="45" text-anchor="middle" fill="#1e40af" style="font-family: Arial, sans-serif; font-size: 12px;">
+        Policiais Assistidos
+      </text>
+    </g>
+    
+    <!-- Estatística 2 -->
+    <g transform="translate(140, 40)">
+      <rect x="0" y="0" width="120" height="60" rx="8" fill="#22c55e" opacity="0.1"/>
+      <text x="60" y="25" text-anchor="middle" fill="#22c55e" style="font-family: Arial, sans-serif; font-size: 20px; font-weight: bold;">
+        1200+
+      </text>
+      <text x="60" y="45" text-anchor="middle" fill="#15803d" style="font-family: Arial, sans-serif; font-size: 12px;">
+        Famílias Ajudadas
+      </text>
+    </g>
+    
+    <!-- Estatística 3 -->
+    <g transform="translate(280, 40)">
+      <rect x="0" y="0" width="120" height="60" rx="8" fill="#f59e0b" opacity="0.1"/>
+      <text x="60" y="25" text-anchor="middle" fill="#f59e0b" style="font-family: Arial, sans-serif; font-size: 20px; font-weight: bold;">
+        150+
+      </text>
+      <text x="60" y="45" text-anchor="middle" fill="#b45309" style="font-family: Arial, sans-serif; font-size: 12px;">
+        Voluntários Ativos
+      </text>
+    </g>
+    
+    <!-- Estatística 4 -->
+    <g transform="translate(420, 40)">
+      <rect x="0" y="0" width="120" height="60" rx="8" fill="#ef4444" opacity="0.1"/>
+      <text x="60" y="25" text-anchor="middle" fill="#ef4444" style="font-family: Arial, sans-serif; font-size: 20px; font-weight: bold;">
+        5
+      </text>
+      <text x="60" y="45" text-anchor="middle" fill="#b91c1c" style="font-family: Arial, sans-serif; font-size: 12px;">
+        Anos de Atuação
+      </text>
+    </g>
+  </g>
+  
+  <!-- Elementos decorativos -->
+  <circle cx="100" cy="350" r="3" fill="#3b82f6" opacity="0.3"/>
+  <circle cx="700" cy="320" r="4" fill="#22c55e" opacity="0.3"/>
+  <circle cx="650" cy="360" r="2" fill="#f59e0b" opacity="0.3"/>
+  <circle cx="120" cy="320" r="2" fill="#ef4444" opacity="0.3"/>
+  
+  <!-- Logo/Símbolo central -->
+  <g transform="translate(375, 320)">
+    <circle cx="25" cy="25" r="20" fill="#2563eb" opacity="0.2"/>
+    <text x="25" y="33" text-anchor="middle" fill="#2563eb" style="font-family: Arial, sans-serif; font-size: 24px;">
+      🔵
+    </text>
+  </g>
+</svg>
